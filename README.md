@@ -1,4 +1,4 @@
-# KAVIR — Premium Men's Fashion E-Commerce Platform
+# GRAB AND GO — Premium Men's Fashion E-Commerce Platform
 
 Full-stack Men's Fashion E-Commerce platform inspired by Myntra and Flipkart, built with **React + Vite + Tailwind CSS** (Frontend), **Java + Spring Boot + Spring Security + JWT** (Backend), and **MySQL** (Database).
 
